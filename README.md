@@ -6,9 +6,7 @@ Mobile supermarket price comparison application, developed in React Native with 
 
 ### Project Preview
 
-<p align="center">
-  <a href="assets/demo.mp4"><b>Watch Video Demo</b></a>
-</p>
+https://github.com/user-attachments/assets/8fbe3bfe-e8cf-4e9d-866e-d654def8fa54
 
 ---
 
